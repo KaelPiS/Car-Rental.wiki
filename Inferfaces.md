@@ -3,3 +3,6 @@ This interface makes entities become version tolerant. Meaning that if they rece
 
 # IIdentifiableEntity <br>
 This interface let the data access layer know which property in the entities is ID. Basicly it is primary key in DB Entity Framework.<br>
+
+#IAccountOwnedEntity <br>
+This interface return the user account ID. <br>
