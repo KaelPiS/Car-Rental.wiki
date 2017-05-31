@@ -1,0 +1,1 @@
+This interface will return the primary key of an entity
