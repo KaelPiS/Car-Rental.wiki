@@ -6,3 +6,4 @@ This interface let the data access layer know which property in the entities is 
 
 # IAccountOwnedEntity <br>
 This interface return the user account ID. <br>
+This interface for security purposes
