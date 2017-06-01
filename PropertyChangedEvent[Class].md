@@ -1,0 +1,3 @@
+-Notify when data get changed by the UI <br>
+-Prevent fire duplicate event by using PropertyChangedSubcribers. This list will hold all the event which has been fired and when you want to fire a new event and that event are already exist, it will reset for you.
+-Make sure you rise PropertyChanged by using compile-time safety.<br>
