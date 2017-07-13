@@ -4,8 +4,8 @@ By using lambda expression, you can write a function that can be passed as argum
 # Prototype <br>
 Put the parameters on the left of lambda operator (=>) and put the expression or statement block on the right<br>
 # Example: <br>
- x => x*x <br>
-This lambda expression take x as parameter and return the value of x*x <br>
+ x => sqr(x) <br>
+This lambda expression take x as parameter and return the value of sqr(x) <br>
 
  
  
