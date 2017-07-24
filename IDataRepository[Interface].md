@@ -1,0 +1,1 @@
+This interface declares basic methods for working with the Entity <br>
