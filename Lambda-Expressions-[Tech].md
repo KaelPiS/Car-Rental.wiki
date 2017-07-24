@@ -3,7 +3,7 @@ Simply represent a method that can be passed as parameter without creating a cus
 Take the form Func<T,..,TResult>: <br>
 T: delegate signature, takes between 0 to 4 parameters <br>
 TResult: return type, represent by the last parameter <br>
-For example: Func<string, int> is equivalent to delete: <br>
+For example: Func<string, int> is equivalent to delegate: <br>
 delegate int Example(string ar) <br>
 
 # What is "Action" <br>
